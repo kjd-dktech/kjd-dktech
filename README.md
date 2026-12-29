@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Data+Scientist;AI+%26+ML+Engineer;Building+ML+systems;NLP+%7C+Computer+Vision+%7C+Remote+Sensing+%7C+MLOps" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Data+Scientist;ML+Engineer;Building+ML+systems;NLP+%7C+Computer+Vision+%7C+Remote+Sensing+%7C+MLOps" alt="Typing SVG" />
 
 *La data science, c'est de l'art*
 
@@ -23,8 +23,7 @@
 
 ## `kjd@github:~$ whoami`
 
-**Kodjo Jean DEGBEVI** — Data Scientist & AI Engineer.  
-I build ML systems.
+**Kodjo Jean DEGBEVI** — Data Science & ML Engineering.
 
 ---
 
@@ -116,6 +115,39 @@ End-to-end AI system for **land cover classification & deforestation monitoring*
 
 </tr>
 <tr>
+
+
+<td width="50%" valign="top">
+
+### [Superstore Sales Analytics](https://github.com/kjd-dktech/superstore_sales_analytics)
+
+ML-powered sales analytics platform for **profit prediction** on Superstore data, with a production-ready **FastAPI backend** and an interactive **Streamlit dashboard**.
+
+`Python` `FastAPI` `Streamlit` `scikit-learn` `Pandas` `Docker`
+
+[![Repo](https://img.shields.io/badge/GitHub-superstore__sales__analytics-181717?style=flat&logo=github&logoColor=white)](https://github.com/kjd-dktech/superstore_sales_analytics)
+[![Streamlit Demo](https://img.shields.io/badge/Streamlit-Demo-FF4B4B?style=flat&logo=streamlit&logoColor=white)](https://mayal-superstore.streamlit.app/)
+[![HF Model](https://img.shields.io/badge/%F0%9F%A4%97_Model-superstore--profit--predictor-FFD21E?style=flat)](https://huggingface.co/kjd-dktech/superstore-profit-predictor)
+[![FastAPI](https://img.shields.io/badge/FastAPI-superstore--api-009688?style=flat&logo=fastapi&logoColor=white)](https://huggingface.co/spaces/kjd-dktech/superstore-api)
+
+</td>
+
+<td width="50%" valign="top">
+
+### [CreditRiskScoring](https://github.com/kjd-dktech/CreditRiskScoring)
+
+ML app for credit default risk prediction.
+
+`Python` `scikit-learn` `Pandas` `SHAP` `FastAPI` `Docker` `Next.JS`
+
+[![Repo](https://img.shields.io/badge/GitHub-CreditRiskScoring-181717?style=flat&logo=github&logoColor=white)](https://github.com/kjd-dktech/CreditRiskScoring)
+[![Demo](https://img.shields.io/badge/%F0%9F%A4%97_Demo-credit--risk--scoring--web-FFD21E?style=flat)](https://huggingface.co/spaces/kjd-dktech/credit-risk-scoring-web)
+
+</td>
+
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 
@@ -138,18 +170,18 @@ Automated detection system for crop bioaggressors (ACMV and Spodoptera frugiperd
 
 <td width="50%" valign="top">
 
-### [Superstore Sales Analytics](https://github.com/kjd-dktech/superstore_sales_analytics)
+### [CNN-MNIST](https://github.com/kjd-dktech/ocr-cnn-mnist)
 
-ML-powered sales analytics platform for **profit prediction** on Superstore data, with a production-ready **FastAPI backend** and an interactive **Streamlit dashboard**.
+Convolutional neuronal network trained on the MNIST dataset.
 
-`Python` `FastAPI` `Streamlit` `scikit-learn` `Pandas` `Docker`
+`Python` `Tensorflow/Keras` `scikit-learn`
 
-[![Repo](https://img.shields.io/badge/GitHub-superstore__sales__analytics-181717?style=flat&logo=github&logoColor=white)](https://github.com/kjd-dktech/superstore_sales_analytics)
-[![Streamlit Demo](https://img.shields.io/badge/Streamlit-Demo-FF4B4B?style=flat&logo=streamlit&logoColor=white)](https://mayal-superstore.streamlit.app/)
-[![HF Model](https://img.shields.io/badge/%F0%9F%A4%97_Model-superstore--profit--predictor-FFD21E?style=flat)](https://huggingface.co/kjd-dktech/superstore-profit-predictor)
-[![FastAPI](https://img.shields.io/badge/FastAPI-superstore--api-009688?style=flat&logo=fastapi&logoColor=white)](https://huggingface.co/spaces/kjd-dktech/superstore-api)
+**Validation accuracy : 99,66%**
+
+[![Repo](https://img.shields.io/badge/GitHub-ocr--cnn--mnist-181717?style=flat&logo=github&logoColor=white)](https://github.com/kjd-dktech/ocr-cnn-mnist)
 
 </td>
+
 </tr>
 </table>
 
